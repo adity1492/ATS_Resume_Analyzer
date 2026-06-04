@@ -1,0 +1,6 @@
+streamlit
+groq
+PyMuPDF
+reportlab
+python-docx
+Pillow
