@@ -1,6 +1,7 @@
 streamlit
 groq
 PyMuPDF
+pdfplumber
 reportlab
 python-docx
 Pillow
